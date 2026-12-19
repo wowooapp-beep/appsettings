@@ -1,8 +1,8 @@
 {
-  "version": "2026-06-22",
+  "version": "2026-12-13",
   "terms": {
     "title": "Terms & Conditions",
-    "lastUpdated": "Effective date: 2026-06-22",
+    "lastUpdated": "Effective date: 2026-12-13",
     "sections": [
       {
         "title": "",
@@ -22,7 +22,7 @@
       },
       {
         "title": "Third-Party Services",
-        "body": "Please note that the Application utilizes third-party services that have their own Terms and Conditions. Below are the third-party service providers used by the Application:\n\n• Google Play Services\n• AdMob\n• Google Analytics for Firebase\n• Firebase Crashlytics\n• RevenueCat"
+        "body": "Please note that the Application utilizes third-party services that have their own Terms and Conditions. Below are the third-party service providers used by the Application:\n\n• Google Play Services\n• Firebase (Authentication, Analytics, Remote Config, Cloud Functions, Cloud Firestore)\n• Google Gemini API\n• RevenueCat\n• Cloudflare (Workers, R2)\n• Google Fonts\n• Open Food Facts"
       },
       {
         "title": "Internet Connection",
@@ -60,7 +60,7 @@
   },
   "privacy": {
     "title": "Privacy Policy",
-    "lastUpdated": "Effective date: 2026-06-22",
+    "lastUpdated": "Effective date: 2026-12-13",
     "sections": [
       {
         "title": "",
@@ -76,15 +76,19 @@
       },
       {
         "title": "Does the Application collect precise real time location information of the device?",
-        "body": "This Application collects your device's location, which helps the Service Provider determine your approximate geographical location and make use of in below ways:\n\n• Geolocation Services: The Service Provider utilizes location data to provide features such as personalized content, relevant recommendations, and location-based services.\n• Analytics and Improvements: Aggregated and anonymized location data helps the Service Provider to analyze user behavior, identify trends, and improve the overall performance and functionality of the Application.\n• Third-Party Services: Periodically, the Service Provider may transmit anonymized location data to external services. These services assist them in enhancing the Application and optimizing their offerings."
+        "body": "No. The Application does not request location permission and does not collect the precise (GPS) location of your device.\n\nGoogle Analytics for Firebase may estimate your approximate country or region from your IP address, for aggregated statistics only."
       },
       {
         "title": "Does the Application use Artificial Intelligence (AI) technologies?",
-        "body": "The Application uses Artificial Intelligence (AI) technologies to enhance user experience and provide certain features. The AI components may process user data in the following ways:\n\n• Personalized Content: AI may analyze your usage patterns to deliver content tailored to your preferences and behavior.\n• Recommendations: AI may suggest features, services, or content based on your interactions within the Application.\n• Automated Functionalities: Certain app features may be powered by AI to automate tasks or improve efficiency.\n• Data Protection: All AI processing is performed in accordance with this privacy policy and applicable laws, ensuring your data is handled securely and responsibly."
+        "body": "Yes. Data is sent for AI analysis only when you actively use these features:\n\n• Photo recognition: the food photo you take or select.\n• Natural-language logging: the meal description you type.\n\nThis data is sent through Firebase Cloud Functions to Google's Gemini API to estimate the food name, portion and nutrients, and the result is returned to your device. The Service Provider does not keep these photos or texts; to enforce the daily usage limit, the server records the number and time of uses for your account.\n\nThe check for whether a photo contains food runs on your device with Google ML Kit and is not uploaded."
+      },
+      {
+        "title": "Where is your data stored?",
+        "body": "Your workout, nutrition and body data and photos are stored mainly on your device.\n\nIf you use cloud backup and sync, this data is uploaded over an encrypted connection (HTTPS) to the Service Provider's storage on Cloudflare (Workers, R2), kept separate by your account ID. When you delete your account in the App, your cloud backup is deleted as well."
       },
       {
         "title": "Do third parties see and/or have access to information obtained by the Application?",
-        "body": "Only aggregated, anonymized data is periodically transmitted to external services to aid the Service Provider in improving the Application and their service. The Service Provider may share your information with third parties in the ways that are described in this privacy statement.\n\nPlease note that the Application utilizes third-party services that have their own Privacy Policy about handling data. Below are the third-party service providers used by the Application:\n\n• Google Play Services\n• AdMob\n• Google Analytics for Firebase\n• Firebase Crashlytics\n• RevenueCat\n\nThe Service Provider may disclose User Provided and Automatically Collected Information:\n\n• as required by law, such as to comply with a subpoena, or similar legal process;\n• when they believe in good faith that disclosure is necessary to protect their rights, protect your safety or the safety of others, investigate fraud, or respond to a government request;\n• with their trusted services providers who work on their behalf, do not have an independent use of the information we disclose to them, and have agreed to adhere to the rules set forth in this privacy statement."
+        "body": "The Application uses the following third-party services, each of which handles data under its own privacy policy:\n\n• Google Play Services, Google Sign-In, Sign in with Apple: account sign-in.\n• Firebase Authentication: account authentication (email address, account ID).\n• Google Analytics for Firebase: automatically collected usage statistics (for example first open, sessions, device type).\n• Firebase Remote Config: app configuration (for example update prompts).\n• Cloud Functions for Firebase, Cloud Firestore, Google Gemini API: AI meal analysis and daily usage counts (see the previous section).\n• RevenueCat: subscription and purchase status. Payments are processed by Google Play / the App Store; the Application never receives your payment details.\n• Cloudflare (Workers, R2): storage for cloud backup and sync (see \"Where is your data stored?\").\n• Google Fonts: fonts on some screens are downloaded from Google's servers (fonts.gstatic.com) the first time they are used and kept on the device; Google receives your IP address and other standard connection information when this happens.\n• Open Food Facts: only the barcode number is sent when you look up a barcode.\n• Google ML Kit: checks on the device whether a photo shows food; photos are not uploaded.\n\nThe Service Provider does not sell your personal data, and may disclose User Provided and Automatically Collected Information:\n\n• as required by law, such as to comply with a subpoena, or similar legal process;\n• when they believe in good faith that disclosure is necessary to protect their rights, protect your safety or the safety of others, investigate fraud, or respond to a government request;\n• with their trusted services providers who work on their behalf, do not have an independent use of the information we disclose to them, and have agreed to adhere to the rules set forth in this privacy statement."
       },
       {
         "title": "What are my opt-out rights?",
@@ -92,7 +96,7 @@
       },
       {
         "title": "What is the data retention policy and how can you manage your information?",
-        "body": "The Service Provider will retain User Provided data for as long as you use the Application and for a reasonable time thereafter. The Service Provider will retain Automatically Collected information for up to 24 months and thereafter may store it in aggregate. If you'd like the Service Provider to delete User Provided Data that you have provided via the Application, please contact them at wowoo.app@gmail.com and we will respond in a reasonable time. Please note that some or all of the User Provided Data may be required in order for the Application to function properly."
+        "body": "The Service Provider will retain User Provided data for as long as you use the Application and for a reasonable time thereafter. The Service Provider will retain Automatically Collected information for up to 24 months and thereafter may store it in aggregate. You can delete your account, the data on your device and your cloud backup in the App under Settings → Account Settings → Delete Account. You can also contact the Service Provider at wowoo.app@gmail.com and we will respond in a reasonable time. Please note that some or all of the User Provided Data may be required in order for the Application to function properly."
       },
       {
         "title": "How does the Application address children's privacy?",
