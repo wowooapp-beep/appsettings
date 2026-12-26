@@ -1,8 +1,8 @@
 {
-  "version": "2026-12-13",
+  "version": "2026-12-21",
   "terms": {
     "title": "Terms & Conditions",
-    "lastUpdated": "Effective date: 2026-12-13",
+    "lastUpdated": "Effective date: 2026-12-21",
     "sections": [
       {
         "title": "",
@@ -22,7 +22,7 @@
       },
       {
         "title": "Third-Party Services",
-        "body": "Please note that the Application utilizes third-party services that have their own Terms and Conditions. Below are the third-party service providers used by the Application:\n\n• Google Play Services\n• Firebase (Authentication, Analytics, Remote Config, Cloud Functions, Cloud Firestore)\n• Google Gemini API\n• RevenueCat\n• Cloudflare (Workers, R2)\n• Google Fonts\n• Open Food Facts"
+        "body": "Please note that the Application utilizes third-party services that have their own Terms and Conditions. Below are the third-party service providers used by the Application:\n\n• Google Play Services\n• Firebase (Authentication, Analytics, Remote Config, Cloud Functions, Cloud Firestore)\n• Google Gemini API\n• RevenueCat\n• Cloudflare (Workers, R2)\n• Open Food Facts"
       },
       {
         "title": "Internet Connection",
@@ -60,7 +60,7 @@
   },
   "privacy": {
     "title": "Privacy Policy",
-    "lastUpdated": "Effective date: 2026-12-13",
+    "lastUpdated": "Effective date: 2026-12-21",
     "sections": [
       {
         "title": "",
@@ -88,7 +88,7 @@
       },
       {
         "title": "Do third parties see and/or have access to information obtained by the Application?",
-        "body": "The Application uses the following third-party services, each of which handles data under its own privacy policy:\n\n• Google Play Services, Google Sign-In, Sign in with Apple: account sign-in.\n• Firebase Authentication: account authentication (email address, account ID).\n• Google Analytics for Firebase: automatically collected usage statistics (for example first open, sessions, device type).\n• Firebase Remote Config: app configuration (for example update prompts).\n• Cloud Functions for Firebase, Cloud Firestore, Google Gemini API: AI meal analysis and daily usage counts (see the previous section).\n• RevenueCat: subscription and purchase status. Payments are processed by Google Play / the App Store; the Application never receives your payment details.\n• Cloudflare (Workers, R2): storage for cloud backup and sync (see \"Where is your data stored?\").\n• Google Fonts: fonts on some screens are downloaded from Google's servers (fonts.gstatic.com) the first time they are used and kept on the device; Google receives your IP address and other standard connection information when this happens.\n• Open Food Facts: only the barcode number is sent when you look up a barcode.\n• Google ML Kit: checks on the device whether a photo shows food; photos are not uploaded.\n\nThe Service Provider does not sell your personal data, and may disclose User Provided and Automatically Collected Information:\n\n• as required by law, such as to comply with a subpoena, or similar legal process;\n• when they believe in good faith that disclosure is necessary to protect their rights, protect your safety or the safety of others, investigate fraud, or respond to a government request;\n• with their trusted services providers who work on their behalf, do not have an independent use of the information we disclose to them, and have agreed to adhere to the rules set forth in this privacy statement."
+        "body": "The Application uses the following third-party services, each of which handles data under its own privacy policy:\n\n• Google Play Services, Google Sign-In, Sign in with Apple: account sign-in.\n• Firebase Authentication: account authentication (email address, account ID).\n• Google Analytics for Firebase: automatically collected usage statistics (for example first open, sessions, device type).\n• Firebase Remote Config: app configuration (for example update prompts).\n• Cloud Functions for Firebase, Cloud Firestore, Google Gemini API: AI meal analysis and daily usage counts (see the previous section).\n• RevenueCat: subscription and purchase status. Payments are processed by Google Play / the App Store; the Application never receives your payment details.\n• Cloudflare (Workers, R2): storage for cloud backup and sync (see \"Where is your data stored?\").\n• Open Food Facts: only the barcode number is sent when you look up a barcode.\n• Google ML Kit: checks on the device whether a photo shows food; photos are not uploaded.\n\nThe Service Provider does not sell your personal data, and may disclose User Provided and Automatically Collected Information:\n\n• as required by law, such as to comply with a subpoena, or similar legal process;\n• when they believe in good faith that disclosure is necessary to protect their rights, protect your safety or the safety of others, investigate fraud, or respond to a government request;\n• with their trusted services providers who work on their behalf, do not have an independent use of the information we disclose to them, and have agreed to adhere to the rules set forth in this privacy statement."
       },
       {
         "title": "What are my opt-out rights?",
