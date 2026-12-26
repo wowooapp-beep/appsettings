@@ -1,8 +1,8 @@
 {
-  "version": "2026-12-13",
+  "version": "2026-12-21",
   "terms": {
     "title": "服務條款",
-    "lastUpdated": "生效日期：2026-12-13",
+    "lastUpdated": "生效日期：2026-12-21",
     "sections": [
       {
         "title": "",
@@ -22,7 +22,7 @@
       },
       {
         "title": "第三方服務",
-        "body": "請注意，本應用程式使用具有各自服務條款的第三方服務。以下為本應用程式所使用的第三方服務供應商：\n\n• Google Play Services\n• Firebase（Authentication、Analytics、Remote Config、Cloud Functions、Cloud Firestore）\n• Google Gemini API\n• RevenueCat\n• Cloudflare（Workers、R2）\n• Google Fonts\n• Open Food Facts"
+        "body": "請注意，本應用程式使用具有各自服務條款的第三方服務。以下為本應用程式所使用的第三方服務供應商：\n\n• Google Play Services\n• Firebase（Authentication、Analytics、Remote Config、Cloud Functions、Cloud Firestore）\n• Google Gemini API\n• RevenueCat\n• Cloudflare（Workers、R2）\n• Open Food Facts"
       },
       {
         "title": "網路連線",
@@ -60,7 +60,7 @@
   },
   "privacy": {
     "title": "隱私政策",
-    "lastUpdated": "生效日期：2026-12-13",
+    "lastUpdated": "生效日期：2026-12-21",
     "sections": [
       {
         "title": "",
@@ -88,7 +88,7 @@
       },
       {
         "title": "第三方是否會看見及／或存取本應用程式所取得的資訊？",
-        "body": "本應用程式使用以下第三方服務，各自依其隱私政策處理資料：\n\n• Google Play Services、Google 登入、Sign in with Apple：帳號登入。\n• Firebase Authentication：帳號驗證（電子郵件、帳號 ID）。\n• Google Analytics for Firebase：自動收集的使用統計（例如首次開啟、使用時段、裝置類型）。\n• Firebase Remote Config：取得 App 設定（例如版本更新提示）。\n• Cloud Functions for Firebase、Cloud Firestore、Google Gemini API：AI 飲食分析與每日使用次數記錄（見上一節）。\n• RevenueCat：訂閱與購買狀態。付款由 Google Play／App Store 處理，本應用程式不會取得您的付款資訊。\n• Cloudflare（Workers、R2）：雲端備份與同步的儲存空間（見「您的資料儲存在哪裡？」）。\n• Google Fonts：部分畫面的字型會在第一次使用時從 Google 的伺服器（fonts.gstatic.com）下載並存在裝置上；下載時 Google 會收到您的 IP 位址等一般連線資訊。\n• Open Food Facts：條碼查詢時只傳送條碼號碼。\n• Google ML Kit：在裝置上判斷照片是否為食物，不會上傳照片。\n\n服務提供者不會出售您的個人資料，並可能在下列情況揭露「使用者提供」與「自動收集」之資訊：\n\n• 法律要求時，例如為遵守傳票或類似法律程序；\n• 當其善意相信揭露係為保護其權利、保護您或他人之安全、調查詐欺，或回應政府要求所必要時；\n• 與代其作業、對我們所揭露之資訊並無獨立用途，且已同意遵守本隱私聲明所訂規則的受信任服務供應商分享。"
+        "body": "本應用程式使用以下第三方服務，各自依其隱私政策處理資料：\n\n• Google Play Services、Google 登入、Sign in with Apple：帳號登入。\n• Firebase Authentication：帳號驗證（電子郵件、帳號 ID）。\n• Google Analytics for Firebase：自動收集的使用統計（例如首次開啟、使用時段、裝置類型）。\n• Firebase Remote Config：取得 App 設定（例如版本更新提示）。\n• Cloud Functions for Firebase、Cloud Firestore、Google Gemini API：AI 飲食分析與每日使用次數記錄（見上一節）。\n• RevenueCat：訂閱與購買狀態。付款由 Google Play／App Store 處理，本應用程式不會取得您的付款資訊。\n• Cloudflare（Workers、R2）：雲端備份與同步的儲存空間（見「您的資料儲存在哪裡？」）。\n• Open Food Facts：條碼查詢時只傳送條碼號碼。\n• Google ML Kit：在裝置上判斷照片是否為食物，不會上傳照片。\n\n服務提供者不會出售您的個人資料，並可能在下列情況揭露「使用者提供」與「自動收集」之資訊：\n\n• 法律要求時，例如為遵守傳票或類似法律程序；\n• 當其善意相信揭露係為保護其權利、保護您或他人之安全、調查詐欺，或回應政府要求所必要時；\n• 與代其作業、對我們所揭露之資訊並無獨立用途，且已同意遵守本隱私聲明所訂規則的受信任服務供應商分享。"
       },
       {
         "title": "我有哪些退出（opt-out）權利？",
